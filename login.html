@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | Katchau</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="header"></div>
+
+    <main class="container">
+        <div class="auth-pagina">
+            <div class="auth-lado">
+                <h2>Bem-vindo de volta a <em>Katchau</em></h2>
+                <ul>
+                    <li><i class="fa-solid fa-box"></i> Acompanhe seus pedidos</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Gerencie seus endereços</li>
+                    <li><i class="fa-solid fa-star"></i> Avalie os produtos que comprou</li>
+                </ul>
+            </div>
+            <form class="auth-form" id="form" novalidate>
+                <h1>Entrar</h1>
+                <p>Acesse sua conta com email e senha.</p>
+                <div class="campo">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <div class="senha-wrap">
+                        <input id="senha" name="senha" type="password" autocomplete="current-password" required>
+                        <button type="button" data-ver-senha aria-label="Mostrar senha"><i class="fa-solid fa-eye"></i></button>
+                    </div>
+                </div>
+                <button class="btn btn-primario btn-bloco btn-grande" type="submit"><i class="fa-solid fa-right-to-bracket"></i> Entrar</button>
+                <div class="rodape-form">Ainda não tem conta? <a href="cadastro.html" id="link-cadastro">Cadastre-se</a></div>
+            </form>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/pages/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | Katchau</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="header"></div>
+
+    <main class="container">
+        <div class="breadcrumb"><a href="index.html">Início</a><i class="fa-solid fa-chevron-right"></i><span id="trilha">Produtos</span></div>
+        <h1 class="titulo-pagina"><span id="titulo">Todos os produtos</span></h1>
+
+        <div class="catalogo">
+            <aside class="cartao filtros fechado" id="filtros">
+                <div class="filtro-grupo">
+                    <h3><i class="fa-solid fa-layer-group"></i> Categorias</h3>
+                    <div id="filtro-categorias"></div>
+                </div>
+                <div class="filtro-grupo">
+                    <h3><i class="fa-solid fa-tag"></i> Preço</h3>
+                    <div class="faixa-preco">
+                        <input class="input" type="number" min="0" step="0.01" placeholder="Min" id="preco-min" aria-label="Preço mínimo">
+                        <input class="input" type="number" min="0" step="0.01" placeholder="Max" id="preco-max" aria-label="Preço máximo">
+                    </div>
+                </div>
+                <div class="filtro-grupo">
+                    <h3><i class="fa-solid fa-boxes-stacked"></i> Disponibilidade</h3>
+                    <label class="filtro-opcao"><input type="checkbox" id="so-estoque"> Somente em estoque</label>
+                </div>
+                <div class="filtro-grupo">
+                    <button class="btn btn-contorno btn-bloco btn-pequeno" id="limpar"><i class="fa-solid fa-eraser"></i> Limpar filtros</button>
+                </div>
+            </aside>
+
+            <section>
+                <div class="barra-catalogo">
+                    <span class="texto-suave" id="contagem">Carregando...</span>
+                    <div style="display:flex;gap:8px;align-items:center">
+                        <button class="btn btn-contorno btn-pequeno btn-filtros-mobile" id="abrir-filtros"><i class="fa-solid fa-filter"></i> Filtros</button>
+                        <select class="input" id="ordem" aria-label="Ordenar">
+                            <option value="relevancia">Ordenar: Nome (A-Z)</option>
+                            <option value="recentes">Mais recentes</option>
+                            <option value="menor">Menor preço</option>
+                            <option value="maior">Maior preço</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="grade-produtos" id="lista"></div>
+            </section>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/pages/produtos.js"></script>
+</body>
+</html>

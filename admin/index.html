@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel administrativo | Katchau</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin">
+    <aside class="admin-lateral" id="lateral">
+        <a href="../index.html" class="logo"><span class="logo-icone"><i class="fa-solid fa-bolt"></i></span><span>Katchau</span><small>ADMIN</small></a>
+        <nav class="admin-nav">
+            <button data-secao="dashboard"><i class="fa-solid fa-gauge-high"></i> Visão geral</button>
+            <div class="grupo">Catálogo</div>
+            <button data-secao="produtos"><i class="fa-solid fa-box"></i> Produtos</button>
+            <button data-secao="categorias"><i class="fa-solid fa-layer-group"></i> Categorias</button>
+            <button data-secao="estoque"><i class="fa-solid fa-warehouse"></i> Estoque <span class="badge oculto" data-badge="estoque"></span></button>
+            <div class="grupo">Vendas</div>
+            <button data-secao="pedidos"><i class="fa-solid fa-receipt"></i> Pedidos <span class="badge oculto" data-badge="pedidos"></span></button>
+            <button data-secao="entregas"><i class="fa-solid fa-truck-fast"></i> Entregas</button>
+            <button data-secao="cupons"><i class="fa-solid fa-ticket"></i> Cupons</button>
+        </nav>
+        <div class="admin-rodape">
+            <a href="../index.html"><i class="fa-solid fa-store"></i> Ver loja</a>
+            <button data-sair-admin><i class="fa-solid fa-right-from-bracket"></i> Sair</button>
+        </div>
+    </aside>
+
+    <div class="admin-principal">
+        <header class="admin-topo">
+            <div style="display:flex;align-items:center;gap:12px">
+                <button class="btn-menu-admin" id="abrir-menu" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+                <h1 id="titulo-secao"></h1>
+            </div>
+            <div class="admin-usuario" id="admin-usuario"></div>
+        </header>
+        <main class="admin-conteudo" id="conteudo"></main>
+    </div>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
